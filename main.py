@@ -1,7 +1,7 @@
 # main.py
 # Punto de entrada del sistema
 print("=== SEMAFA Sistema de Gestión de Software ===")
-print("Versión 1.0 Inicializada correctamente")
+print("Versión 1.2 Con Login y Autenticación de Permisos")
 import login
 import auth
 
