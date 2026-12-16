@@ -2,6 +2,8 @@
 # Punto de entrada del sistema
 print("=== SEMAFA Sistema de Gestión de Software ===")
 print("Versión 1.0 Inicializada correctamente")
+import login
+import auth
 
 def mostrar_menu():
     print("1. Iniciar Sesión")
@@ -10,3 +12,5 @@ def mostrar_menu():
 
 if __name__ == "__main__":
     mostrar_menu()
+    if login.solicitar_login():
+        print("Permiso crear (admin):", auth.verificar_permiso("admin", "crear"))
